@@ -1,0 +1,13 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+$card-max-width: 450px;
+
+.benefitCard {
+  background-color: color(primary-blue-muted);
+  border-radius: $radius-xlg;
+  padding: space('2');
+  width: $card-max-width;
+  font-weight: 300;
+  font-size: font-size('lg');
+}

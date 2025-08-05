@@ -1,0 +1,57 @@
+// Colors
+$colors: (
+        'primary-blue': #105AE8,
+        'primary-blue-light': #5E9CF8,
+        'primary-blue-muted': #EBF5FF,
+        'primary-blue-dark': #10288B,
+        'coral': #FC6151,
+        'purple': #AD7BFF,
+        'teal': #1BDFC8,
+        'surface-light': #F2F3F6,
+        'surface-medium': #E7EBED,
+        'success': #3fba43,
+        'danger': #CE2729,
+        'warning': #EBA143,
+        'success-muted': #3fba4320,
+        'danger-muted': #CE272910,
+        'warning-muted': #EBA14320,
+);
+
+
+// Typography
+$font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+
+$font-family-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+$font-family-headings: 'Host Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+
+//  Font Sizes
+$font-sizes: (
+        'sm': 0.875rem,   // 14px
+        'base': 1rem,     // 16px
+        'lg': 1.25rem,    // 20px
+        'xl': 1.5rem,     // 24px
+        '2xl': 2rem,      // 32px
+);
+
+// Essential Spacing Only
+$spacing: (
+        '0': 0,
+        '1': 0.5rem,    // 8px
+        '2': 1rem,      // 16px
+        '3': 1.5rem,    // 24px
+        '4': 2rem,      // 32px
+        '5': 3rem,      // 48px
+);
+
+// Breakpoints - Mobile First
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+
+// Border Radius
+$radius: 4px;
+$radius-lg: 8px;
+$radius-xlg: 16px;
+
+// Basic Shadow
+$shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 4px 6px rgba(0, 0, 0, 0.1);

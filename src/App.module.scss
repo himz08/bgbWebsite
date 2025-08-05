@@ -1,0 +1,50 @@
+@use './styles/variables' as *;
+@use './styles/mixins' as *;
+
+.app {
+  min-height: 100vh;
+  padding: space(2);
+
+  @include tablet {
+    padding: space(3);
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: space(3);
+
+  h1 {
+    color: color('text');
+  }
+}
+
+.filters {
+  display: flex;
+  gap: space(2);
+  margin-bottom: space(3);
+  flex-wrap: wrap;
+}
+
+.charts {
+  display: grid;
+  gap: space(3);
+  grid-template-columns: 1fr;
+
+  @include tablet {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.chartItem {
+  @include card;
+
+  h3 {
+    color: color('text');
+    margin-bottom: space(2);
+  }
+}

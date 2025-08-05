@@ -1,0 +1,41 @@
+@use 'variables' as *;
+
+// Color helper
+@function color($name) {
+  @return map-get($colors, $name);
+}
+
+// Spacing helper
+@function space($value) {
+  @return map-get($spacing, $value);
+}
+
+// Font size helper
+@function font-size($size) {
+  @return map-get($font-sizes, $size);
+}
+
+// Simple responsive mixin
+@mixin tablet {
+  @media (min-width: $breakpoint-md) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: $breakpoint-lg) {
+    @content;
+  }
+}
+
+// Card style
+@mixin card {
+  background: color('background');
+  border-radius: $radius-lg;
+  box-shadow: $shadow;
+  padding: space(2);
+
+  @include tablet {
+    padding: space(3);
+  }
+}

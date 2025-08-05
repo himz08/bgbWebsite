@@ -1,0 +1,45 @@
+@use 'variables' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-family-primary;
+  font-size: map-get($font-sizes, 'base');
+  line-height: 1.6;
+  color: map-get($colors, 'text');
+  background-color: map-get($colors, 'surface');
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-family-headings;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: map-get($spacing, '2');
+}
+
+h1 {
+  font-size: map-get($font-sizes, '2xl');
+}
+
+h2 {
+  font-size: map-get($font-sizes, 'xl');
+}
+
+h3 {
+  font-size: map-get($font-sizes, 'lg');
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
